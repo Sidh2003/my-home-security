@@ -61,7 +61,8 @@
 
             <!-- Call Button -->
             <a href="tel:+1234567890" class="butn border-0">
-                <span class="text-btn">Call Our Security Expert</span>
+                <span class="text-btn"><i class="fa-solid fa-phone" style="color:white"></i> Call Our Security
+                    Expert</span>
             </a>
 
         </div>

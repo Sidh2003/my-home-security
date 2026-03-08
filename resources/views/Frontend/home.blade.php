@@ -4,7 +4,7 @@
 @endsection
 @section('content')
     <!-- BANNER
-                                                                                                                                                                                                                                                                                                                                                                                                                                                         ================================================== -->
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         ================================================== -->
     <section class="py-6 py-md-16 py-lg-20 py-xxl-24 bg-img cover-background left-overlay-dark" data-overlay-dark="8"
         data-background="/frontend/my-img/banner-04.jpg">
         <div class="container pt-1-9 pt-sm-6 pt-md-0 mt-n1-9">
@@ -13,8 +13,8 @@
                     <h1
                         class="display-10 display-md-5 display-lg-4 display-xl-2 text-shadow text-white mb-4 text-white fw-bolder lh-1">
                         Secure Your Home, Protect Your Family</h1>
-                    <a href="tel:+1234567890" class="butn-style02 align-middle white mb-4 mb-sm-0 me-sm-4"><span
-                            class="text-btn">Connect Now</span></a>
+                    <a href="tel:+1234567890" class="butn white secondary-hover align-middle white mb-4 mb-sm-0 me-sm-4"><span
+                            class="text-btn"><i class="fa-solid fa-phone"></i> Connect Now</span></a>
                 </div>
             </div>
         </div>
@@ -207,7 +207,7 @@
 
 
     <!-- EXTRA
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ================================================== -->
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ================================================== -->
     <section class="bg-img cover-background primary-overlay" data-overlay-dark="7"
         data-background="/frontend/img/bg/bg-05.jpg">
         <div class="container">
@@ -229,16 +229,16 @@
     </section>
 
     <!-- COUNTER
-                                                                                                                                        
+                                                                                                                                                                        
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ================================================== -->
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ================================================== -->
     <section class="bg-light bg-img background-position-center background-no-repeat"
         data-background="/frontend/my-img/map.png">
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-lg-7 mb-1-9 mb-lg-0 wow fadeIn" data-wow-delay="200ms">
                     <div class="pe-xxl-2-3">
-                        <div class="section-heading-style2 mb-2 mb-sm-3 wow fadeIn" data-wow-delay="100ms">
+                        <div class="section-heading mb-2 mb-sm-3 wow fadeIn" data-wow-delay="100ms">
                             <span>testimonial</span>
                             <h2 class="display-5 font-weight-800 mb-0">What our client say</h2>
                         </div>
@@ -306,10 +306,10 @@
     </section>
 
     <!-- PROCESS
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ================================================== -->
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ================================================== -->
     <section class="bg-dark">
         <div class="container">
-            <div class="section-heading-style2 mb-2-3 mb-md-2-9 mb-lg-6 text-center wow fadeIn" data-wow-delay="100ms">
+            <div class="section-heading mb-2-3 mb-md-2-9 mb-lg-6 text-center wow fadeIn" data-wow-delay="100ms">
                 <span class="text-white">Process</span>
                 <h2 class="display-5 font-weight-800 text-white mb-0">Easy process steps</h2>
             </div>
@@ -356,7 +356,7 @@
                 </div>
                 <div class="col-md-8 wow fadeIn" data-wow-delay="200ms">
                     <div class="bg-secondary h-100 p-1-9 p-lg-6 position-relative">
-                        <h3 class="text-white"><a href="tel:+1234567890">Call Us (+11)123 456 789</a></h3>
+                        <h3 class="text-white call-text"><a href="tel:+1234567890">Call Us (+11)123 456 789</a></h3>
                         <p class="text-white mb-0">If you're searching out advice, please call us. We will discover you and
                             get in touch.</p>
                         <span class="position-absolute top-35 left-n25px"><i

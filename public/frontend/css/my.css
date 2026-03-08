@@ -172,3 +172,12 @@
         margin-bottom: 25px;
         color: #666;
     }
+
+    .navbar-brand img {
+        max-height: 70px;
+        transition-duration: 0.5s;
+    }
+
+    .call-text a:hover {
+        color: #2a334e;
+    }
