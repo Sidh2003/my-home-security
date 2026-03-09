@@ -10,7 +10,7 @@
         }
     </style>
     <!-- PAGE TITLE
-                                            ================================================== -->
+                                                                                ================================================== -->
     <section class="page-title-section bg-img cover-background top-position1" data-overlay-dark="5"
         data-background="/frontend/my-img/bg-01.jpg">
         <div class="container">
@@ -32,23 +32,25 @@
     </section>
 
     <!-- TERMS AND CONDITIONS
-                                            ================================================== -->
+                                                                                ================================================== -->
     <section>
         <div class="container">
             <div class="row justify-content-center">
                 <div class="col-lg-12">
                     <div class="p-1-6 p-md-2-2 border border-color-extra-light-gray border-radius-5">
 
+                        <!-- Terms and Conditions -->
                         <div class="mb-1-6 mb-lg-1-9 mb-xl-2-5">
                             <h3 class="mb-3 h4">Terms and Conditions</h3>
                             <p>
-                                Welcome to My Home Security. These Terms and Conditions govern your use of our website,
-                                products, and services. By accessing or using our website or services, you agree to be bound
-                                by these Terms. If you do not agree with any part of these Terms, please do not use our
-                                services.
+                                Welcome to My Home Security. These Terms and Conditions (“Terms”) govern your use of our
+                                website, products, and services. By accessing or using our website or services, you agree to
+                                be bound by these Terms. If you do not agree with any part of these Terms, please do not use
+                                our services.
                             </p>
                         </div>
 
+                        <!-- Use of Our Services -->
                         <div class="mb-1-6 mb-lg-1-9 mb-xl-2-5">
                             <h3 class="mb-3 h4">1. Use of Our Services</h3>
                             <p class="mb-0">
@@ -58,6 +60,7 @@
                             </p>
                         </div>
 
+                        <!-- Account Registration -->
                         <div class="mb-1-6 mb-lg-1-9 mb-xl-2-5">
                             <h3 class="mb-3 h4">2. Account Registration</h3>
                             <p class="mb-0">
@@ -67,6 +70,7 @@
                             </p>
                         </div>
 
+                        <!-- Purchases and Payments -->
                         <div class="mb-1-6 mb-lg-1-9 mb-xl-2-5">
                             <h3 class="mb-3 h4">3. Purchases and Payments</h3>
                             <p class="mb-0">
@@ -76,6 +80,7 @@
                             </p>
                         </div>
 
+                        <!-- Installation and Monitoring Services -->
                         <div class="mb-1-6 mb-lg-1-9 mb-xl-2-5">
                             <h3 class="mb-3 h4">4. Installation and Monitoring Services</h3>
                             <p class="mb-0">
@@ -85,36 +90,44 @@
                             </p>
                         </div>
 
+                        <!-- Intellectual Property -->
                         <div class="mb-1-6 mb-lg-1-9 mb-xl-2-5">
                             <h3 class="mb-3 h4">5. Intellectual Property</h3>
                             <p class="mb-0">
-                                All content on our website including logos, designs, text, graphics, and software is the
+                                All content on our website—including logos, designs, text, graphics, and software—is the
                                 property of My Home Security or its licensors and is protected by intellectual property
                                 laws. You may not reproduce, distribute, or create derivative works from any content without
                                 our express written permission.
                             </p>
                         </div>
 
+                        <!-- User Conduct -->
                         <div class="mb-1-6 mb-lg-1-9 mb-xl-2-5">
                             <h3 class="mb-3 h4">6. User Conduct</h3>
                             <p>You agree not to:</p>
+
                             <ul class="list-style3">
-                                <li>Use the site for any unlawful purpose.</li>
-                                <li>Interfere with the operation or security of the website.</li>
-                                <li>Attempt to gain unauthorized access to any part of the site or services.</li>
-                                <li>Upload or transmit viruses, malware, or harmful code.</li>
+                                <li><i class="ti-check text-primary me-3"></i>A) Use the site for any unlawful purpose;</li>
+                                <li><i class="ti-check text-primary me-3"></i>B) Interfere with the operation or security of
+                                    the website;</li>
+                                <li><i class="ti-check text-primary me-3"></i>C) Attempt to gain unauthorized access to any
+                                    part of the site or services;</li>
+                                <li><i class="ti-check text-primary me-3"></i>D) Upload or transmit viruses, malware, or
+                                    harmful code.</li>
                             </ul>
                         </div>
 
+                        <!-- Disclaimers -->
                         <div class="mb-1-6 mb-lg-1-9 mb-xl-2-5">
                             <h3 class="mb-3 h4">7. Disclaimers</h3>
                             <p class="mb-0">
-                                Our website and services are provided as is and as available. We make no warranties, express
-                                or implied, including but not limited to merchantability, fitness for a particular purpose,
-                                or non-infringement. We do not guarantee uninterrupted or error-free service.
+                                Our website and services are provided “as is” and “as available.” We make no warranties,
+                                express or implied, including but not limited to merchantability, fitness for a particular
+                                purpose, or non-infringement. We do not guarantee uninterrupted or error-free service.
                             </p>
                         </div>
 
+                        <!-- Limitation of Liability -->
                         <div class="mb-1-6 mb-lg-1-9 mb-xl-2-5">
                             <h3 class="mb-3 h4">8. Limitation of Liability</h3>
                             <p class="mb-0">
@@ -124,6 +137,7 @@
                             </p>
                         </div>
 
+                        <!-- Privacy -->
                         <div class="mb-1-6 mb-lg-1-9 mb-xl-2-5">
                             <h3 class="mb-3 h4">9. Privacy</h3>
                             <p class="mb-0">
@@ -132,6 +146,7 @@
                             </p>
                         </div>
 
+                        <!-- Termination -->
                         <div class="mb-1-6 mb-lg-1-9 mb-xl-2-5">
                             <h3 class="mb-3 h4">10. Termination</h3>
                             <p class="mb-0">
@@ -141,6 +156,7 @@
                             </p>
                         </div>
 
+                        <!-- Governing Law -->
                         <div class="mb-1-6 mb-lg-1-9 mb-xl-2-5">
                             <h3 class="mb-3 h4">11. Governing Law</h3>
                             <p class="mb-0">
@@ -150,20 +166,23 @@
                             </p>
                         </div>
 
+                        <!-- Changes to Terms -->
                         <div class="mb-1-6 mb-lg-1-9 mb-xl-2-5">
                             <h3 class="mb-3 h4">12. Changes to Terms</h3>
                             <p class="mb-0">
-                                We may update these Terms from time to time. When we do, we will revise the Effective Date
+                                We may update these Terms from time to time. When we do, we will revise the “Effective Date”
                                 at the top of this page. Continued use of our services after changes have been posted
                                 constitutes your acceptance of the updated Terms.
                             </p>
                         </div>
 
+                        <!-- Contact -->
                         <div>
                             <h3 class="mb-3 h4">13. Contact Us</h3>
+                            <p>If you have any questions about these Terms, please contact us:</p>
+
                             <p class="mb-0">
-                                Phone: <a href="tel:+1234567890">+1 (888) 447-6319 </a> <br>
-                                Address: 973 NE Queens Ln, Hillsboro, OR 97124
+                                Phone: <a href="tel:+18558436011">+1 (855) 843-6011</a>
                             </p>
                         </div>
 

@@ -22,8 +22,8 @@ Route::get('/privacy-policy', function () {
     return view('Frontend.privacy-policy');
 });
 
-Route::get('/terms-and-conditon', function () {
-    return view('Frontend.terms-and-conditon');
+Route::get('/terms-and-condition', function () {
+    return view('Frontend.terms-and-condition');
 });
 
 

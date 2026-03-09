@@ -42,7 +42,7 @@
 
 <body>
 
-    <a href="tel:+919999999999" class="call-float">
+    <a href="tel:+18558436011" class="call-float">
         <i class="fa-solid fa-phone" style="color:white"></i>
     </a>
 
@@ -54,13 +54,13 @@
             <span class="popup-close">&times;</span>
 
             <!-- Logo -->
-            <img src="/frontend/my-img/new-logo.png" class="popup-logo" alt="Nextus Home Security">
+            <img src="/frontend/my-img/new-logo.png" class="popup-logo" alt="Home Security">
 
             <h3>Talk To Security Experts</h3>
             <p>Get 3 Months Free Monitoring Services</p>
 
             <!-- Call Button -->
-            <a href="tel:+1234567890" class="butn border-0">
+            <a href="tel:+18558436011" class="butn border-0">
                 <span class="text-btn"><i class="fa-solid fa-phone" style="color:white"></i> Call Our Security
                     Expert</span>
             </a>
@@ -83,14 +83,15 @@
             <div class="top-bar bg-secondary">
                 <div class="container">
                     <div class="row">
-                        <div class="col-md-9 col-xs-12">
-                            <div class="top-bar-info">
-                                <ul class="ps-0">
-                                    <li><i class="ti-mobile"></i>(+123) 456 7890</li>
-                                    <li class="d-none d-sm-inline-block"><i class="ti-email"></i>addyour@emailhere</li>
-                                </ul>
+                        <div class="col-md-12 col-xs-12">
+                            <div class="top-bar-info d-flex justify-content-center">
+                                <p class="mb-0 text-center">
+                                    <b>Limited Time Offer:</b> Talk To Our Security Experts & Get 3 Months Free
+                                    Monitoring Services
+                                </p>
                             </div>
                         </div>
+
                     </div>
                 </div>
             </div>
@@ -131,10 +132,10 @@
                                     <div class="attr-nav align-items-xl-center ms-xl-auto main-font">
                                         <ul>
 
-                                            <li class="d-none d-xl-inline-block"><a href="tel:+0123456789"
+                                            <li class="d-none d-xl-inline-block"><a href="tel:+18558436011"
                                                     class="butn sm"><span><i class="fa-solid fa-phone"
-                                                            style="color:white"></i> +1 (111)
-                                                        000-1111</span></a></li>
+                                                            style="color:white"></i> +1 (855)
+                                                        843-6011</span></a></li>
                                         </ul>
                                     </div>
                                     <!-- end attribute navigation -->
@@ -165,68 +166,54 @@
                 <div class="row gx-5 gy-4 pb-5 border-bottom border-secondary">
 
                     <!-- About -->
-                    <div class="col-md-6 col-lg-3">
+                    <div class="col-lg-6 col-md-6">
                         <h5 class="text-white mb-3">My Home Security</h5>
-                        <p class="text-light">
-                            <b class="highlight">My Home Security</b> provides advanced and reliable security solutions
-                            for homes and businesses. With modern technology and expert support,
-                            we create safe environments for you and your loved ones.
-                        </p>
-                    </div>
-
-                    <!-- Address -->
-                    <div class="col-md-6 col-lg-3">
-                        <h5 class="text-white mb-3">Address</h5>
-                        <p class="text-light mb-0">
-                            London — <br>
-                            4211 Webster Street Rahway <br>
-                            Franklin Park, Indiana
+                        <p class="text-light mb-0 footer-about">
+                            <b>My Home Security</b> provides advanced and reliable security
+                            solutions for homes and businesses. With modern technology
+                            and expert support, we create safe environments for you
+                            and your loved ones.
                         </p>
                     </div>
 
                     <!-- Contact -->
-                    <div class="col-md-6 col-lg-3">
+                    <div class="col-lg-3 col-md-6">
                         <h5 class="text-white mb-3">Say Hello</h5>
 
-                        <p class="mb-2">
+                        {{-- <p class="mb-2">
                             <a href="mailto:info@yourdomain.com" class="text-light text-decoration-none">
                                 info@yourdomain.com
                             </a>
-                        </p>
+                        </p> --}}
 
-                        <p>
-                            <a href="tel:+442056581823" class="text-light text-decoration-none fs-5">
-                                +44 205-658-1823
+                        <p class="mb-0 fs-5">
+                            <a href="tel:+18558436011" class="text-light text-decoration-none">
+                                +1 855-843-6011
                             </a>
                         </p>
                     </div>
 
                     <!-- Quick Links -->
-                    <div class="col-md-6 col-lg-3">
+                    <div class="col-lg-3 col-md-6">
                         <h5 class="text-white mb-3">Quick Links</h5>
 
-                        <ul class="list-unstyled">
-                            <li class="mb-2">
-                                <a href="/" class="text-light text-decoration-none">Home</a>
-                            </li>
-                            <li class="mb-2">
-                                <a href="/#about" class="text-light text-decoration-none">About Us</a>
-                            </li>
-                            <li class="mb-2">
-                                <a href="/#contact" class="text-light text-decoration-none">Contact Us</a>
-                            </li>
-                            <li class="mb-2">
-                                <a href="/privacy-policy" class="text-light text-decoration-none">Privacy Policy</a>
-                            </li>
-                            <li>
-                                <a href="/terms-and-conditon" class="text-light text-decoration-none">
-                                    Terms And Conditions
-                                </a>
-                            </li>
+                        <ul class="list-unstyled footer-links">
+                            <li><a href="/">Home</a></li>
+                            <li><a href="/#about">About Us</a></li>
+                            <li><a href="/#contact">Contact Us</a></li>
+                            <li><a href="/privacy-policy">Privacy Policy</a></li>
+                            <li><a href="/terms-and-condition">Terms & Conditions</a></li>
                         </ul>
                     </div>
 
                 </div>
+                <style>
+                    .footer-links a {
+                        color: #ffffff;
+                        padding-left: 4px;
+                    }
+                </style>
+
 
                 <!-- Copyright -->
                 <div class="row py-3">
